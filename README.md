@@ -12,3 +12,12 @@ SKILLS
 To use data to solve problems and support better business decision 
 
 Thanks for visiting my portfolio 
+## 📂 My Projects
+
+### Sales Analysis Project (SQL)
+
+Analysed a sales dataset using Microsoft SQL Server to identify product performance, customer spending patterns, city revenue and business opportunities.
+
+**Tools:** SQL Server Management Studio (SSMS), SQL.
+
+[View Sales Analysis Project](./Sales-Analysis/)
