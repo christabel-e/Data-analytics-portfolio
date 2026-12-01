@@ -1,2 +1,14 @@
-# Data-analytics-portfolio
-My data analytics portfolio showcasing projects, practical skills, data cleaning, analysis and business insight using excel, SQL, and power bi 
+Hi, I'm EJAKPOMEWHE CHRISTABEL 
+I'M AN ASPIRING data analyst and computer science student passionate about turning data into meaningful insights 
+SKILLS 
+* MIcrosoft excel
+* SQL
+* Power BI
+
+ PROJECT
+ This portfolio showcase my data cleaning, analysis, and business intelligence projects.
+
+ GOAL
+To use data to solve problems and support better business decision 
+
+Thanks for visiting my portfolio 
